@@ -86,7 +86,13 @@ your file manager when prompted).
 **No local setup?** Every push runs the GitHub Actions workflow in
 `.github/workflows/android.yml`, which runs the tests and builds the debug APK.
 Open the repository's **Actions** tab, pick the latest run, and download the
-`lexivandra-debug-apk` artifact.
+`lexivandra-debug-apk` artifact (a zip containing `app-debug.apk`).
+
+The same workflow then boots an Android 14 emulator and runs
+`ci/smoke_test.py`: it installs the APK, solves Kenya puzzle 1 once by swiping
+and once with tap-to-select + Submit, checks the completion page, force-stops
+and relaunches the app to confirm the save, and fails on any crash. Its
+screenshots are uploaded as the `smoke-test-screenshots` artifact.
 
 ## Tests and puzzle validation
 
