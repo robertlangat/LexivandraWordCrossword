@@ -1,0 +1,76 @@
+{
+ "destinations": [
+  {"id": "kenya", "levels": [
+   {"letters": "TAR", "words": ["ART", "RAT"], "note": "Day one. A dusty road out of Nairobi and a notebook with blank pages."},
+   {"letters": "TEA", "words": ["EAT", "TEA", "ATE"], "fact": "The equator runs right across Kenya, so the country lies in both the Northern and Southern Hemispheres."},
+   {"letters": "OWN", "words": ["NOW", "OWN", "WON"], "note": "Morning chai at a roadside stall. The guide sketches our route on a napkin."},
+   {"letters": "LION", "words": ["LION", "LOIN", "OIL"], "fact": "Mount Kenya, at 5,199 metres, is the second-highest mountain in Africa."},
+   {"letters": "MANE", "words": ["NAME", "MANE", "MEAN", "MAN", "MEN"], "note": "A lioness rests in the shade of an acacia, completely unbothered by us."},
+   {"letters": "TRAIL", "words": ["TRAIL", "TRIAL", "RAIL", "TAIL", "AIR", "ART"], "fact": "Every year vast herds of wildebeest and zebra follow the rains between Tanzania's Serengeti and Kenya's Maasai Mara."},
+   {"letters": "LAKES", "words": ["LAKES", "LEAKS", "LAKE", "SEAL", "SALE", "ASK"], "note": "The lake shore shimmers pink from a distance. Up close, it is all wings."},
+   {"letters": "HERDS", "words": ["HERDS", "SHRED", "HERD", "SHED", "HER", "RED"], "fact": "Lake Nakuru is famous for the flamingos that gather in great flocks along its shallow shores."},
+   {"letters": "HORNS", "words": ["HORNS", "SHORN", "HORN", "SON", "NOR"], "note": "A rhino and her calf graze at dusk. Our guide whispers to keep the engine off."},
+   {"letters": "SAFARI", "words": ["SAFARI", "FAIRS", "AFAR", "FAIR", "AIRS", "AIR", "FAR"], "fact": "UNESCO describes Lamu Old Town as the oldest and best-preserved Swahili settlement in East Africa."}
+  ]},
+  {"id": "petra", "levels": [
+   {"letters": "STONE", "words": ["STONE", "NOTES", "TONES", "NOTE", "NEST", "ONE", "TEN"], "note": "Wadi Musa at dawn. The hills are the colour of strong tea."},
+   {"letters": "RUINS", "words": ["RUINS", "RUIN", "RUNS", "URNS", "SUN", "RUN", "URN", "SIN"], "fact": "Petra was the capital of the Nabataeans, a people who grew wealthy from the caravan trade in incense and spices."},
+   {"letters": "CARVE", "words": ["CARVE", "CRAVE", "CAVE", "RACE", "ACRE", "CARE", "ARC", "EAR"], "note": "Every cliff face here seems to hide a doorway."},
+   {"letters": "SANDAL", "words": ["SANDAL", "SALAD", "LANDS", "NASAL", "LAND", "SAND", "LAD", "AND"], "fact": "Much of Petra was carved directly into the region's red, pink and orange sandstone cliffs."},
+   {"letters": "CAMELS", "words": ["CAMELS", "CAMEL", "SCALE", "MEALS", "CALM", "LACE", "SAME", "ELM"], "note": "A camel kneels with great dignity, then refuses to stand up again."},
+   {"letters": "TEMPLE", "words": ["TEMPLE", "MEET", "MELT", "PELT", "PEEL", "EEL", "LET", "PET"], "fact": "Most visitors enter Petra through the Siq, a narrow sandstone gorge about 1.2 kilometres long."},
+   {"letters": "DESERT", "words": ["DESERT", "RESTED", "STEER", "TREES", "DETER", "REST", "SEED", "DEER"], "note": "Mint tea in a Bedouin tent. The silence out here has a texture."},
+   {"letters": "TRADES", "words": ["TRADES", "TREADS", "STARED", "TRADE", "STARE", "DATES", "TEARS", "DART", "STAR"], "fact": "The carved facade of the Treasury, Al-Khazneh, rises nearly 40 metres above the ground."},
+   {"letters": "CARVED", "words": ["CARVED", "CEDAR", "RACED", "CRAVE", "CARD", "CAVE", "DEAR", "READ"], "note": "Eight hundred steps up to the Monastery. Our legs file a formal complaint."},
+   {"letters": "ANCIENT", "words": ["ANCIENT", "CANINE", "ENACT", "NEAT", "CANE", "NICE", "NINE", "CAT", "TIN"], "fact": "Petra was inscribed as a UNESCO World Heritage Site in 1985."}
+  ]},
+  {"id": "kyoto", "levels": [
+   {"letters": "GARDEN", "words": ["GARDEN", "DANGER", "RANGED", "GRADE", "RANGE", "ANGER", "GRAND", "NEAR", "DEAR"], "note": "Kyoto Station hums. Somewhere beyond it, a temple bell is ringing."},
+   {"letters": "SHRINE", "words": ["SHRINE", "SHINER", "SHINE", "RINSE", "SIREN", "HIRES", "HEIR", "SHIN", "HER"], "fact": "Fushimi Inari Taisha is famous for the thousands of vermilion torii gates that line the trails up Mount Inari."},
+   {"letters": "MAPLES", "words": ["MAPLES", "SAMPLE", "MAPLE", "PALMS", "LEAPS", "LAMP", "PALE", "MEAL", "SPA"], "note": "A single red leaf lands on the page as I write this."},
+   {"letters": "STREAM", "words": ["STREAM", "MASTER", "SMART", "STEAM", "TEAMS", "MATES", "TERM", "ARMS", "MAT"], "fact": "Kyoto served as Japan's imperial capital for more than a thousand years, from 794 until 1868."},
+   {"letters": "PETALS", "words": ["PETALS", "PLATES", "STAPLE", "PASTEL", "SLEPT", "PLATE", "LEAPT", "TALE", "STEP", "PAST"], "note": "Along the Philosopher's Path, the canal carries petals like tiny boats."},
+   {"letters": "SPRING", "words": ["SPRING", "GRINS", "GRIPS", "RINGS", "SPRIG", "PING", "SIGN", "SPIN", "PIG"], "fact": "The upper floors of Kinkaku-ji, the Golden Pavilion, are covered in gold leaf."},
+   {"letters": "CASTLE", "words": ["CASTLE", "SCALE", "SLATE", "STEAL", "LEAST", "CAST", "LACE", "SALT", "CAT"], "note": "Nightingale floors squeak with every step. That was the point."},
+   {"letters": "SILENT", "words": ["SILENT", "LISTEN", "TINSEL", "INLET", "LINES", "TILES", "LENS", "LINT"], "fact": "UNESCO's Historic Monuments of Ancient Kyoto, listed in 1994, include 17 sites in Kyoto, Uji and Otsu."},
+   {"letters": "LANTERN", "words": ["LANTERN", "RENTAL", "ANTLER", "TANNER", "LEARN", "ALTER", "LATER", "RANT", "LANE"], "note": "Evening in Gion. Paper lanterns glow along wooden teahouse fronts."},
+   {"letters": "BLOSSOM", "words": ["BLOSSOM", "BLOOMS", "BOSOM", "BLOOM", "LOOMS", "SOLOS", "BOOM", "LOSS", "MOSS", "SLOB"], "fact": "The rock garden at Ryoan-ji holds 15 stones, placed so that at least one is always hidden from any seat on the veranda."}
+  ]},
+  {"id": "cappadocia", "levels": [
+   {"letters": "BALLOON", "words": ["BALLOON", "LOAN", "LOON", "BALL", "BOON", "ALL", "BOA", "LAB", "NAB"], "note": "Four a.m. alarm. Burners roar in the dark like friendly dragons."},
+   {"letters": "CAVERNS", "words": ["CAVERNS", "CAVERN", "CRAVEN", "CRANES", "RAVENS", "CARVES", "SNARE", "CRAVE", "SCAR", "VANE"], "fact": "Cappadocia's fairy chimneys formed as wind and water wore away soft volcanic tuff beneath harder rock caps."},
+   {"letters": "SUNRISE", "words": ["SUNRISE", "INSURE", "NURSES", "ISSUE", "RINSE", "RUINS", "SIREN", "URINE", "SURE", "RUNS"], "note": "A hundred balloons rise together, and the valley turns gold."},
+   {"letters": "POTTERY", "words": ["POTTERY", "POETRY", "POTTER", "PRETTY", "OTTER", "TROPE", "TYPE", "POET", "ROPE", "TOY"], "fact": "Avanos sits on the Kizilirmak, the 'Red River', and is known for pottery made from the river's red clay."},
+   {"letters": "CANDLES", "words": ["CANDLES", "CANDLE", "ASCEND", "CLEANS", "DANCES", "SCALED", "LANCE", "SEDAN", "CLAN", "DEAL"], "note": "Our cave hotel room is cool even at noon. The walls are carved, not built."},
+   {"letters": "TUNNELS", "words": ["TUNNELS", "TUNNEL", "UNSENT", "LUTES", "TUNES", "NUNS", "LUST", "STUN", "TUNE", "NUT"], "fact": "Derinkuyu, one of the region's underground cities, reaches roughly 85 metres below the surface."},
+   {"letters": "PIGEONS", "words": ["PIGEONS", "PIGEON", "SPONGE", "PONIES", "POISE", "OPENS", "SPINE", "NOISE", "SONG", "PINE"], "note": "Pigeon Valley. Hundreds of tiny dovecotes are cut into the cliffs."},
+   {"letters": "ORCHARD", "words": ["ORCHARD", "CHARD", "CHORD", "HOARD", "ROACH", "ARDOR", "ROAD", "CORD", "ARCH", "CHAR"], "fact": "The Goreme Open-Air Museum preserves rock-cut churches decorated with Byzantine frescoes."},
+   {"letters": "CHIMNEY", "words": ["CHIMNEY", "CHIME", "MINCE", "NICHE", "HYMN", "INCH", "CHIN", "MINE", "NICE", "MICE"], "note": "Sunset from a ridge. The rock shifts from cream to apricot to rose."},
+   {"letters": "FLOATING", "words": ["FLOATING", "FLOAT", "GIANT", "ALONG", "FINAL", "FLING", "FOAL", "GAIT", "INTO", "LIFT"], "fact": "Goreme National Park and the Rock Sites of Cappadocia became a UNESCO World Heritage Site in 1985."}
+  ]},
+  {"id": "andes", "levels": [
+   {"letters": "GLACIER", "words": ["GLACIER", "GARLIC", "CLEAR", "GRACE", "LARGE", "CIGAR", "REGAL", "GLARE", "RICE", "RAIL", "CAGE"], "note": "Cusco, 3,400 metres up. Coca tea, slow steps, short breaths."},
+   {"letters": "CONDORS", "words": ["CONDORS", "CONDOR", "CORDON", "DONORS", "CROONS", "SCORN", "DONOR", "DOORS", "CORN", "SOON"], "fact": "The Andes are the longest continental mountain range on Earth, running about 7,000 kilometres along South America."},
+   {"letters": "CLIMBER", "words": ["CLIMBER", "LIMBER", "CLIMB", "CRIME", "RELIC", "BRIM", "CRIB", "LIMB", "MICE", "LIME"], "note": "The trail switchbacks forever. A farmer passes us carrying twice our load."},
+   {"letters": "TERRACE", "words": ["TERRACE", "RETRACE", "CAREER", "CRATER", "CREATE", "TRACE", "ERECT", "REACT", "EATER", "CARE", "TREE"], "fact": "Aconcagua in Argentina, close to 7,000 metres high, is the tallest mountain outside Asia."},
+   {"letters": "POTATOES", "words": ["POTATOES", "TEAPOTS", "POTATO", "TEAPOT", "TOAST", "STOOP", "PASTE", "STATE", "ATOP", "POST", "SOAP"], "fact": "Potatoes were first domesticated in the Andes, around southern Peru and northwestern Bolivia, thousands of years ago."},
+   {"letters": "WEAVING", "words": ["WEAVING", "WAVING", "NAIVE", "GIVEN", "VEGAN", "WAIVE", "VIEW", "WINE", "WING", "GAVE"], "note": "In the market, a weaver shows us how colours come from plants and insects."},
+   {"letters": "PLATEAU", "words": ["PLATEAU", "PALATE", "PLATE", "PETAL", "LEAPT", "TALE", "PALE", "TAPE", "PEAT"], "fact": "Machu Picchu, built by the Inca in the 15th century, sits about 2,430 metres above sea level."},
+   {"letters": "ALPACAS", "words": ["ALPACAS", "ALPACA", "CLASP", "SCALP", "CLAPS", "ALAS", "CLAP", "SLAP", "CAPS", "SPA"], "note": "An alpaca inspects my notebook and decides it is not food. Mostly."},
+   {"letters": "HIGHLAND", "words": ["HIGHLAND", "ALIGN", "GLAND", "HIGH", "HAND", "HANG", "LAND", "NAIL", "DIAL", "GLAD", "LAID"], "fact": "Lake Titicaca, on the border of Peru and Bolivia, is often called the highest navigable lake in the world."},
+   {"letters": "MOUNTAIN", "words": ["MOUNTAIN", "AMOUNT", "NATION", "ANOINT", "MOUNT", "UNION", "MAIN", "UNIT", "MOAT", "IOTA", "ATOM"], "fact": "The Andean condor has one of the largest wingspans of any land bird, reaching about 3 metres."}
+  ]},
+  {"id": "reef", "levels": [
+   {"letters": "LAGOONS", "words": ["LAGOONS", "LAGOON", "SALOON", "SLOGAN", "SALON", "ALONG", "GOALS", "LOANS", "SLANG", "LOGO", "SONG", "SOLO"], "note": "Cairns. Salt on the air and a boat that smells of sunscreen."},
+   {"letters": "TURTLES", "words": ["TURTLES", "TURTLE", "RESULT", "RUSTLE", "UTTERS", "TRUEST", "LURES", "TRUST", "UTTER", "RULES", "TRUE", "LUTE"], "fact": "Six of the world's seven species of marine turtle are found on the Great Barrier Reef."},
+   {"letters": "ISLANDS", "words": ["ISLANDS", "ISLAND", "SNAILS", "SANDS", "LANDS", "SAILS", "NAILS", "DIALS", "SLAIN", "LAID", "SAID"], "note": "A cay so small you can walk around it before your coffee cools."},
+   {"letters": "CURRENT", "words": ["CURRENT", "RETURN", "TURNER", "TRUCE", "RECUR", "TUNER", "CURE", "TURN", "RENT", "CUTE"], "fact": "The Great Barrier Reef stretches for more than 2,300 kilometres along the coast of Queensland, Australia."},
+   {"letters": "SNORKEL", "words": ["SNORKEL", "LONERS", "LONER", "SNORE", "ROLES", "LOSER", "LORE", "ROLE", "ROSE", "ELK"], "note": "Face down in the water. A parrotfish crunches coral like breakfast cereal."},
+   {"letters": "OCEANIC", "words": ["OCEANIC", "CANOE", "OCEAN", "CONIC", "ICON", "COIN", "ONCE", "CONE", "NICE", "ACNE"], "fact": "Corals are colonies of tiny animals called polyps, relatives of jellyfish and sea anemones."},
+   {"letters": "SANDBARS", "words": ["SANDBARS", "SANDBAR", "BRANDS", "BRAND", "BARNS", "BANDS", "SANDS", "BRASS", "BARN", "DARN", "BRAN"], "note": "Low tide reveals a ribbon of white sand in the middle of the sea."},
+   {"letters": "STARFISH", "words": ["STARFISH", "FAITHS", "SHIRTS", "STAIRS", "SHAFT", "SHIFT", "FIRST", "FAITH", "TRASH", "HAIRS", "FISH", "RAFT"], "fact": "The reef system is made up of nearly 3,000 individual reefs and around 900 islands."},
+   {"letters": "PLANKTON", "words": ["PLANKTON", "PLANK", "PLANT", "POLKA", "TALON", "TONAL", "PLAN", "PLOT", "TALK", "TANK", "LOAN", "KNOT"], "fact": "Many reef corals spawn together at night in late spring, a few nights after a full moon."},
+   {"letters": "TROPICAL", "words": ["TROPICAL", "APRICOT", "TOPICAL", "OPTICAL", "PATROL", "PORTAL", "TAILOR", "CORAL", "PILOT", "TRAIL", "PATIO", "TOPIC"], "fact": "The Great Barrier Reef was inscribed as a UNESCO World Heritage Site in 1981."}
+  ]}
+ ]
+}

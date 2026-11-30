@@ -1,0 +1,709 @@
+{
+ "destination": "cappadocia",
+ "levels": [
+  {
+   "id": "cappadocia-01",
+   "number": 31,
+   "letters": "BALLOON",
+   "rows": 6,
+   "cols": 7,
+   "reward": 30,
+   "words": [
+    {
+     "word": "BALL",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "LAB",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "BOON",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LOAN",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "LOON",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "BALLOON",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "BOA",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "ALL",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NAB",
+     "row": 5,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "Four a.m. alarm. Burners roar in the dark like friendly dragons."
+  },
+  {
+   "id": "cappadocia-02",
+   "number": 32,
+   "letters": "CAVERNS",
+   "rows": 9,
+   "cols": 9,
+   "reward": 30,
+   "words": [
+    {
+     "word": "CRAVEN",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SNARE",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CRANES",
+     "row": 1,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "CARVES",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "CAVERNS",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CAVERN",
+     "row": 3,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "RAVENS",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SCAR",
+     "row": 5,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "VANE",
+     "row": 5,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "CRAVE",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "fact": "Cappadocia's fairy chimneys formed as wind and water wore away soft volcanic tuff beneath harder rock caps."
+  },
+  {
+   "id": "cappadocia-03",
+   "number": 33,
+   "letters": "SUNRISE",
+   "rows": 7,
+   "cols": 10,
+   "reward": 32,
+   "words": [
+    {
+     "word": "SURE",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "RINSE",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "NURSES",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "INSURE",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "URINE",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "RUINS",
+     "row": 2,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "ISSUE",
+     "row": 3,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "SIREN",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "RUNS",
+     "row": 5,
+     "col": 6,
+     "dir": "across"
+    },
+    {
+     "word": "SUNRISE",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "A hundred balloons rise together, and the valley turns gold."
+  },
+  {
+   "id": "cappadocia-04",
+   "number": 34,
+   "letters": "POTTERY",
+   "rows": 9,
+   "cols": 8,
+   "reward": 32,
+   "words": [
+    {
+     "word": "TYPE",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TOY",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PRETTY",
+     "row": 1,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "POTTERY",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TROPE",
+     "row": 3,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "POTTER",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "OTTER",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "POET",
+     "row": 5,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "POETRY",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ROPE",
+     "row": 8,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "fact": "Avanos sits on the Kizilirmak, the 'Red River', and is known for pottery made from the river's red clay."
+  },
+  {
+   "id": "cappadocia-05",
+   "number": 35,
+   "letters": "CANDLES",
+   "rows": 10,
+   "cols": 9,
+   "reward": 32,
+   "words": [
+    {
+     "word": "SCALED",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "ASCEND",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "DANCES",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "CLAN",
+     "row": 2,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "CANDLE",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CLEANS",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "DEAL",
+     "row": 3,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "CANDLES",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "LANCE",
+     "row": 5,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "SEDAN",
+     "row": 8,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Our cave hotel room is cool even at noon. The walls are carved, not built."
+  },
+  {
+   "id": "cappadocia-06",
+   "number": 36,
+   "letters": "TUNNELS",
+   "rows": 8,
+   "cols": 9,
+   "reward": 34,
+   "words": [
+    {
+     "word": "LUST",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "UNSENT",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "TUNNEL",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LUTES",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "STUN",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TUNES",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NUT",
+     "row": 2,
+     "col": 6,
+     "dir": "across"
+    },
+    {
+     "word": "TUNNELS",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "TUNE",
+     "row": 4,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "NUNS",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Derinkuyu, one of the region's underground cities, reaches roughly 85 metres below the surface."
+  },
+  {
+   "id": "cappadocia-07",
+   "number": 37,
+   "letters": "PIGEONS",
+   "rows": 8,
+   "cols": 10,
+   "reward": 34,
+   "words": [
+    {
+     "word": "PIGEON",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "PONIES",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "POISE",
+     "row": 0,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "PIGEONS",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NOISE",
+     "row": 3,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "OPENS",
+     "row": 3,
+     "col": 9,
+     "dir": "down"
+    },
+    {
+     "word": "SPONGE",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SONG",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "SPINE",
+     "row": 5,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "PINE",
+     "row": 7,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "Pigeon Valley. Hundreds of tiny dovecotes are cut into the cliffs."
+  },
+  {
+   "id": "cappadocia-08",
+   "number": 38,
+   "letters": "ORCHARD",
+   "rows": 9,
+   "cols": 8,
+   "reward": 34,
+   "words": [
+    {
+     "word": "ROACH",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "HOARD",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "CORD",
+     "row": 1,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "ROAD",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CHORD",
+     "row": 4,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "CHARD",
+     "row": 4,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "ARCH",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "ARDOR",
+     "row": 4,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "ORCHARD",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "CHAR",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "fact": "The Goreme Open-Air Museum preserves rock-cut churches decorated with Byzantine frescoes."
+  },
+  {
+   "id": "cappadocia-09",
+   "number": 39,
+   "letters": "CHIMNEY",
+   "rows": 9,
+   "cols": 8,
+   "reward": 36,
+   "words": [
+    {
+     "word": "INCH",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "HYMN",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "MINCE",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "NICE",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CHIN",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "MINE",
+     "row": 2,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "NICHE",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CHIME",
+     "row": 4,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "MICE",
+     "row": 5,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "CHIMNEY",
+     "row": 7,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "Sunset from a ridge. The rock shifts from cream to apricot to rose."
+  },
+  {
+   "id": "cappadocia-10",
+   "number": 40,
+   "letters": "FLOATING",
+   "rows": 9,
+   "cols": 9,
+   "reward": 36,
+   "words": [
+    {
+     "word": "FLOAT",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "FINAL",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "LIFT",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "ALONG",
+     "row": 2,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "FLING",
+     "row": 3,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "FLOATING",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "GIANT",
+     "row": 4,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "FOAL",
+     "row": 6,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "GAIT",
+     "row": 7,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "INTO",
+     "row": 8,
+     "col": 5,
+     "dir": "across"
+    }
+   ],
+   "fact": "Goreme National Park and the Rock Sites of Cappadocia became a UNESCO World Heritage Site in 1985."
+  }
+ ]
+}

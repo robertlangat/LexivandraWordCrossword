@@ -1,0 +1,661 @@
+{
+ "destination": "kyoto",
+ "levels": [
+  {
+   "id": "kyoto-01",
+   "number": 21,
+   "letters": "GARDEN",
+   "rows": 9,
+   "cols": 7,
+   "reward": 24,
+   "words": [
+    {
+     "word": "RANGE",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "ANGER",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "DANGER",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "DEAR",
+     "row": 2,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "RANGED",
+     "row": 2,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "GRAND",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "GRADE",
+     "row": 4,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "GARDEN",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "NEAR",
+     "row": 8,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "Kyoto Station hums. Somewhere beyond it, a temple bell is ringing."
+  },
+  {
+   "id": "kyoto-02",
+   "number": 22,
+   "letters": "SHRINE",
+   "rows": 9,
+   "cols": 7,
+   "reward": 24,
+   "words": [
+    {
+     "word": "HER",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "HEIR",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "SHIN",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "HIRES",
+     "row": 2,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "SHINER",
+     "row": 2,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "RINSE",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SIREN",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "SHRINE",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "SHINE",
+     "row": 8,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Fushimi Inari Taisha is famous for the thousands of vermilion torii gates that line the trails up Mount Inari."
+  },
+  {
+   "id": "kyoto-03",
+   "number": 23,
+   "letters": "MAPLES",
+   "rows": 8,
+   "cols": 8,
+   "reward": 24,
+   "words": [
+    {
+     "word": "SPA",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "MAPLES",
+     "row": 1,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "SAMPLE",
+     "row": 1,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "PALE",
+     "row": 2,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "LAMP",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PALMS",
+     "row": 3,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "LEAPS",
+     "row": 3,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "MEAL",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "MAPLE",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "note": "A single red leaf lands on the page as I write this."
+  },
+  {
+   "id": "kyoto-04",
+   "number": 24,
+   "letters": "STREAM",
+   "rows": 8,
+   "cols": 8,
+   "reward": 26,
+   "words": [
+    {
+     "word": "MAT",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "TERM",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "MATES",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "MASTER",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "TEAMS",
+     "row": 3,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "ARMS",
+     "row": 3,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "STEAM",
+     "row": 3,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "SMART",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "STREAM",
+     "row": 7,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "Kyoto served as Japan's imperial capital for more than a thousand years, from 794 until 1868."
+  },
+  {
+   "id": "kyoto-05",
+   "number": 25,
+   "letters": "PETALS",
+   "rows": 10,
+   "cols": 7,
+   "reward": 26,
+   "words": [
+    {
+     "word": "STEP",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "PLATE",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "PAST",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "PETALS",
+     "row": 2,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "PLATES",
+     "row": 2,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "PASTEL",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SLEPT",
+     "row": 5,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "TALE",
+     "row": 6,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "STAPLE",
+     "row": 7,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "LEAPT",
+     "row": 9,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "note": "Along the Philosopher's Path, the canal carries petals like tiny boats."
+  },
+  {
+   "id": "kyoto-06",
+   "number": 26,
+   "letters": "SPRING",
+   "rows": 8,
+   "cols": 8,
+   "reward": 26,
+   "words": [
+    {
+     "word": "SPRING",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "SPIN",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "GRINS",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "PING",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PIG",
+     "row": 2,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "RINGS",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "GRIPS",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "SPRIG",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SIGN",
+     "row": 7,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "fact": "The upper floors of Kinkaku-ji, the Golden Pavilion, are covered in gold leaf."
+  },
+  {
+   "id": "kyoto-07",
+   "number": 27,
+   "letters": "CASTLE",
+   "rows": 8,
+   "cols": 8,
+   "reward": 28,
+   "words": [
+    {
+     "word": "CAT",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "CAST",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "SCALE",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "SLATE",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "STEAL",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SALT",
+     "row": 3,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "LACE",
+     "row": 3,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LEAST",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CASTLE",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Nightingale floors squeak with every step. That was the point."
+  },
+  {
+   "id": "kyoto-08",
+   "number": 28,
+   "letters": "SILENT",
+   "rows": 8,
+   "cols": 8,
+   "reward": 28,
+   "words": [
+    {
+     "word": "LISTEN",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "LENS",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "SILENT",
+     "row": 1,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "TINSEL",
+     "row": 1,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "LINT",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "INLET",
+     "row": 3,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "LINES",
+     "row": 5,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "TILES",
+     "row": 7,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "fact": "UNESCO's Historic Monuments of Ancient Kyoto, listed in 1994, include 17 sites in Kyoto, Uji and Otsu."
+  },
+  {
+   "id": "kyoto-09",
+   "number": 29,
+   "letters": "LANTERN",
+   "rows": 8,
+   "cols": 9,
+   "reward": 28,
+   "words": [
+    {
+     "word": "ANTLER",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "TANNER",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "RENTAL",
+     "row": 1,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "LEARN",
+     "row": 2,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LANTERN",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "LATER",
+     "row": 3,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "LANE",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "ALTER",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "RANT",
+     "row": 7,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "note": "Evening in Gion. Paper lanterns glow along wooden teahouse fronts."
+  },
+  {
+   "id": "kyoto-10",
+   "number": 30,
+   "letters": "BLOSSOM",
+   "rows": 7,
+   "cols": 10,
+   "reward": 30,
+   "words": [
+    {
+     "word": "SLOB",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LOOMS",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SOLOS",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "BLOSSOM",
+     "row": 1,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "BLOOMS",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "BLOOM",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "BOOM",
+     "row": 3,
+     "col": 6,
+     "dir": "across"
+    },
+    {
+     "word": "MOSS",
+     "row": 3,
+     "col": 9,
+     "dir": "down"
+    },
+    {
+     "word": "BOSOM",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "LOSS",
+     "row": 6,
+     "col": 6,
+     "dir": "across"
+    }
+   ],
+   "fact": "The rock garden at Ryoan-ji holds 15 stones, placed so that at least one is always hidden from any seat on the veranda."
+  }
+ ]
+}

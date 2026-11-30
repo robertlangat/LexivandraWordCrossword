@@ -1,0 +1,2 @@
+# Real English words missing from the Hunspell expansion. One per line.
+shorn

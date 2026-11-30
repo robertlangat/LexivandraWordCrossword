@@ -1,0 +1,601 @@
+{
+ "destination": "petra",
+ "levels": [
+  {
+   "id": "petra-01",
+   "number": 11,
+   "letters": "STONE",
+   "rows": 7,
+   "cols": 7,
+   "reward": 16,
+   "words": [
+    {
+     "word": "NOTE",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "TONES",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "TEN",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NOTES",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "STONE",
+     "row": 3,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "ONE",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "NEST",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Wadi Musa at dawn. The hills are the colour of strong tea."
+  },
+  {
+   "id": "petra-02",
+   "number": 12,
+   "letters": "RUINS",
+   "rows": 6,
+   "cols": 7,
+   "reward": 18,
+   "words": [
+    {
+     "word": "URNS",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "RUIN",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "RUINS",
+     "row": 2,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "RUNS",
+     "row": 2,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "SIN",
+     "row": 2,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "RUN",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "URN",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SUN",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "Petra was the capital of the Nabataeans, a people who grew wealthy from the caravan trade in incense and spices."
+  },
+  {
+   "id": "petra-03",
+   "number": 13,
+   "letters": "CARVE",
+   "rows": 7,
+   "cols": 7,
+   "reward": 18,
+   "words": [
+    {
+     "word": "EAR",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "ARC",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "CAVE",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "ACRE",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "RACE",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "CRAVE",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "CARVE",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CARE",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "Every cliff face here seems to hide a doorway."
+  },
+  {
+   "id": "petra-04",
+   "number": 14,
+   "letters": "SANDAL",
+   "rows": 7,
+   "cols": 7,
+   "reward": 18,
+   "words": [
+    {
+     "word": "SANDAL",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SALAD",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LAD",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LANDS",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NASAL",
+     "row": 2,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "SAND",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "AND",
+     "row": 3,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "LAND",
+     "row": 5,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "fact": "Much of Petra was carved directly into the region's red, pink and orange sandstone cliffs."
+  },
+  {
+   "id": "petra-05",
+   "number": 15,
+   "letters": "CAMELS",
+   "rows": 8,
+   "cols": 7,
+   "reward": 20,
+   "words": [
+    {
+     "word": "CAMELS",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CAMEL",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "MEALS",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SCALE",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SAME",
+     "row": 2,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CALM",
+     "row": 4,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "ELM",
+     "row": 5,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "LACE",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "A camel kneels with great dignity, then refuses to stand up again."
+  },
+  {
+   "id": "petra-06",
+   "number": 16,
+   "letters": "TEMPLE",
+   "rows": 6,
+   "cols": 7,
+   "reward": 20,
+   "words": [
+    {
+     "word": "EEL",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "LET",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "MEET",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "PELT",
+     "row": 2,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "PET",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PEEL",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "MELT",
+     "row": 3,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "TEMPLE",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Most visitors enter Petra through the Siq, a narrow sandstone gorge about 1.2 kilometres long."
+  },
+  {
+   "id": "petra-07",
+   "number": 17,
+   "letters": "DESERT",
+   "rows": 8,
+   "cols": 8,
+   "reward": 20,
+   "words": [
+    {
+     "word": "DEER",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "REST",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "RESTED",
+     "row": 2,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "DETER",
+     "row": 2,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "TREES",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "DESERT",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "STEER",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "SEED",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Mint tea in a Bedouin tent. The silence out here has a texture."
+  },
+  {
+   "id": "petra-08",
+   "number": 18,
+   "letters": "TRADES",
+   "rows": 9,
+   "cols": 7,
+   "reward": 22,
+   "words": [
+    {
+     "word": "STAR",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "DART",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "TEARS",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "STARED",
+     "row": 1,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "TREADS",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "TRADE",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "DATES",
+     "row": 4,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "TRADES",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "STARE",
+     "row": 8,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "fact": "The carved facade of the Treasury, Al-Khazneh, rises nearly 40 metres above the ground."
+  },
+  {
+   "id": "petra-09",
+   "number": 19,
+   "letters": "CARVED",
+   "rows": 7,
+   "cols": 8,
+   "reward": 22,
+   "words": [
+    {
+     "word": "DEAR",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "READ",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "CARD",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CAVE",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "RACED",
+     "row": 1,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "CRAVE",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "CARVED",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CEDAR",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "note": "Eight hundred steps up to the Monastery. Our legs file a formal complaint."
+  },
+  {
+   "id": "petra-10",
+   "number": 20,
+   "letters": "ANCIENT",
+   "rows": 8,
+   "cols": 7,
+   "reward": 22,
+   "words": [
+    {
+     "word": "CANE",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CAT",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "NICE",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "NEAT",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CANINE",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "ENACT",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "TIN",
+     "row": 5,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "NINE",
+     "row": 5,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "ANCIENT",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Petra was inscribed as a UNESCO World Heritage Site in 1985."
+  }
+ ]
+}

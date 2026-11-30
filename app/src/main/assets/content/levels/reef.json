@@ -1,0 +1,781 @@
+{
+ "destination": "reef",
+ "levels": [
+  {
+   "id": "reef-01",
+   "number": 51,
+   "letters": "LAGOONS",
+   "rows": 11,
+   "cols": 8,
+   "reward": 44,
+   "words": [
+    {
+     "word": "GOALS",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "SOLO",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "SALON",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "LOANS",
+     "row": 2,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "SLANG",
+     "row": 2,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "LOGO",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SLOGAN",
+     "row": 5,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "SALOON",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "LAGOON",
+     "row": 5,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "ALONG",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SONG",
+     "row": 7,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "LAGOONS",
+     "row": 9,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "Cairns. Salt on the air and a boat that smells of sunscreen."
+  },
+  {
+   "id": "reef-02",
+   "number": 52,
+   "letters": "TURTLES",
+   "rows": 10,
+   "cols": 10,
+   "reward": 44,
+   "words": [
+    {
+     "word": "UTTER",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "LURES",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "LUTE",
+     "row": 1,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "RESULT",
+     "row": 2,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "TRUEST",
+     "row": 2,
+     "col": 9,
+     "dir": "down"
+    },
+    {
+     "word": "TRUST",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "RUSTLE",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "UTTERS",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "TURTLE",
+     "row": 4,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "TURTLES",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "TRUE",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "RULES",
+     "row": 8,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "fact": "Six of the world's seven species of marine turtle are found on the Great Barrier Reef."
+  },
+  {
+   "id": "reef-03",
+   "number": 53,
+   "letters": "ISLANDS",
+   "rows": 9,
+   "cols": 9,
+   "reward": 44,
+   "words": [
+    {
+     "word": "LANDS",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "DIALS",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "SLAIN",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LAID",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ISLAND",
+     "row": 2,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "SAID",
+     "row": 2,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "ISLANDS",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NAILS",
+     "row": 4,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SAILS",
+     "row": 4,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "SNAILS",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "SANDS",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "A cay so small you can walk around it before your coffee cools."
+  },
+  {
+   "id": "reef-04",
+   "number": 54,
+   "letters": "CURRENT",
+   "rows": 7,
+   "cols": 9,
+   "reward": 46,
+   "words": [
+    {
+     "word": "CUTE",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TURNER",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "RETURN",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "CURE",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "RECUR",
+     "row": 1,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "TRUCE",
+     "row": 2,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TURN",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TUNER",
+     "row": 3,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "RENT",
+     "row": 3,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "CURRENT",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "The Great Barrier Reef stretches for more than 2,300 kilometres along the coast of Queensland, Australia."
+  },
+  {
+   "id": "reef-05",
+   "number": 55,
+   "letters": "SNORKEL",
+   "rows": 9,
+   "cols": 8,
+   "reward": 46,
+   "words": [
+    {
+     "word": "ROLES",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "LONERS",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "LONER",
+     "row": 2,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "SNORKEL",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SNORE",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LOSER",
+     "row": 4,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "ELK",
+     "row": 6,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "ROSE",
+     "row": 6,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "ROLE",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "LORE",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "Face down in the water. A parrotfish crunches coral like breakfast cereal."
+  },
+  {
+   "id": "reef-06",
+   "number": 56,
+   "letters": "OCEANIC",
+   "rows": 8,
+   "cols": 7,
+   "reward": 46,
+   "words": [
+    {
+     "word": "CONIC",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ONCE",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "CANOE",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "ICON",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "OCEANIC",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "COIN",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "OCEAN",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CONE",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "ACNE",
+     "row": 4,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "NICE",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Corals are colonies of tiny animals called polyps, relatives of jellyfish and sea anemones."
+  },
+  {
+   "id": "reef-07",
+   "number": 57,
+   "letters": "SANDBARS",
+   "rows": 10,
+   "cols": 9,
+   "reward": 48,
+   "words": [
+    {
+     "word": "DARN",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "BARN",
+     "row": 1,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "BARNS",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "SANDBARS",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SANDBAR",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "BRANDS",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "BANDS",
+     "row": 4,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "BRASS",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "BRAN",
+     "row": 5,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "BRAND",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SANDS",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "Low tide reveals a ribbon of white sand in the middle of the sea."
+  },
+  {
+   "id": "reef-08",
+   "number": 58,
+   "letters": "STARFISH",
+   "rows": 10,
+   "cols": 10,
+   "reward": 48,
+   "words": [
+    {
+     "word": "FISH",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "STAIRS",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "RAFT",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "SHIRTS",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "FAITHS",
+     "row": 1,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "FIRST",
+     "row": 3,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "SHAFT",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "STARFISH",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "FAITH",
+     "row": 5,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "HAIRS",
+     "row": 5,
+     "col": 9,
+     "dir": "down"
+    },
+    {
+     "word": "SHIFT",
+     "row": 7,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TRASH",
+     "row": 9,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "The reef system is made up of nearly 3,000 individual reefs and around 900 islands."
+  },
+  {
+   "id": "reef-09",
+   "number": 59,
+   "letters": "PLANKTON",
+   "rows": 10,
+   "cols": 9,
+   "reward": 48,
+   "words": [
+    {
+     "word": "PLANKTON",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "PLANK",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "TONAL",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "PLANT",
+     "row": 2,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "TALON",
+     "row": 3,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "POLKA",
+     "row": 4,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "TALK",
+     "row": 6,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TANK",
+     "row": 6,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "PLOT",
+     "row": 6,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "PLAN",
+     "row": 7,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "LOAN",
+     "row": 8,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "KNOT",
+     "row": 9,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "fact": "Many reef corals spawn together at night in late spring, a few nights after a full moon."
+  },
+  {
+   "id": "reef-10",
+   "number": 60,
+   "letters": "TROPICAL",
+   "rows": 11,
+   "cols": 10,
+   "reward": 50,
+   "words": [
+    {
+     "word": "PATIO",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "TRAIL",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "OPTICAL",
+     "row": 1,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "TROPICAL",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PORTAL",
+     "row": 3,
+     "col": 9,
+     "dir": "down"
+    },
+    {
+     "word": "TOPICAL",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TAILOR",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "APRICOT",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "CORAL",
+     "row": 6,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "PATROL",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "PILOT",
+     "row": 10,
+     "col": 5,
+     "dir": "across"
+    }
+   ],
+   "fact": "The Great Barrier Reef was inscribed as a UNESCO World Heritage Site in 1981."
+  }
+ ]
+}

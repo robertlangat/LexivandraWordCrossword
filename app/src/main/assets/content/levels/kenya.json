@@ -1,0 +1,391 @@
+{
+ "destination": "kenya",
+ "levels": [
+  {
+   "id": "kenya-01",
+   "number": 1,
+   "letters": "TAR",
+   "rows": 3,
+   "cols": 3,
+   "reward": 10,
+   "words": [
+    {
+     "word": "RAT",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "ART",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Day one. A dusty road out of Nairobi and a notebook with blank pages."
+  },
+  {
+   "id": "kenya-02",
+   "number": 2,
+   "letters": "TEA",
+   "rows": 3,
+   "cols": 3,
+   "reward": 10,
+   "words": [
+    {
+     "word": "EAT",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ATE",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "TEA",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "The equator runs right across Kenya, so the country lies in both the Northern and Southern Hemispheres."
+  },
+  {
+   "id": "kenya-03",
+   "number": 3,
+   "letters": "OWN",
+   "rows": 3,
+   "cols": 3,
+   "reward": 12,
+   "words": [
+    {
+     "word": "NOW",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "WON",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "OWN",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "Morning chai at a roadside stall. The guide sketches our route on a napkin."
+  },
+  {
+   "id": "kenya-04",
+   "number": 4,
+   "letters": "LION",
+   "rows": 4,
+   "cols": 4,
+   "reward": 12,
+   "words": [
+    {
+     "word": "LOIN",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "OIL",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LION",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Mount Kenya, at 5,199 metres, is the second-highest mountain in Africa."
+  },
+  {
+   "id": "kenya-05",
+   "number": 5,
+   "letters": "MANE",
+   "rows": 6,
+   "cols": 4,
+   "reward": 12,
+   "words": [
+    {
+     "word": "MAN",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "MEN",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "NAME",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "MEAN",
+     "row": 2,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "MANE",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "A lioness rests in the shade of an acacia, completely unbothered by us."
+  },
+  {
+   "id": "kenya-06",
+   "number": 6,
+   "letters": "TRAIL",
+   "rows": 5,
+   "cols": 7,
+   "reward": 14,
+   "words": [
+    {
+     "word": "ART",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "TRIAL",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "TAIL",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "AIR",
+     "row": 1,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "RAIL",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "TRAIL",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Every year vast herds of wildebeest and zebra follow the rains between Tanzania's Serengeti and Kenya's Maasai Mara."
+  },
+  {
+   "id": "kenya-07",
+   "number": 7,
+   "letters": "LAKES",
+   "rows": 7,
+   "cols": 5,
+   "reward": 14,
+   "words": [
+    {
+     "word": "LEAKS",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "SEAL",
+     "row": 1,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "LAKES",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SALE",
+     "row": 4,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "ASK",
+     "row": 4,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "LAKE",
+     "row": 6,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "note": "The lake shore shimmers pink from a distance. Up close, it is all wings."
+  },
+  {
+   "id": "kenya-08",
+   "number": 8,
+   "letters": "HERDS",
+   "rows": 6,
+   "cols": 5,
+   "reward": 14,
+   "words": [
+    {
+     "word": "HERD",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "HER",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "SHRED",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "HERDS",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SHED",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "RED",
+     "row": 5,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "Lake Nakuru is famous for the flamingos that gather in great flocks along its shallow shores."
+  },
+  {
+   "id": "kenya-09",
+   "number": 9,
+   "letters": "HORNS",
+   "rows": 5,
+   "cols": 6,
+   "reward": 16,
+   "words": [
+    {
+     "word": "HORNS",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "HORN",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "SHORN",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "NOR",
+     "row": 2,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "SON",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "note": "A rhino and her calf graze at dusk. Our guide whispers to keep the engine off."
+  },
+  {
+   "id": "kenya-10",
+   "number": 10,
+   "letters": "SAFARI",
+   "rows": 7,
+   "cols": 6,
+   "reward": 16,
+   "words": [
+    {
+     "word": "FAR",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "AIR",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "FAIR",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "AFAR",
+     "row": 2,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "FAIRS",
+     "row": 2,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "SAFARI",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "AIRS",
+     "row": 6,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "UNESCO describes Lamu Old Town as the oldest and best-preserved Swahili settlement in East Africa."
+  }
+ ]
+}

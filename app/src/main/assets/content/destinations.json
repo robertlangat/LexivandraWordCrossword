@@ -1,0 +1,58 @@
+{
+ "destinations": [
+  {
+   "id": "kenya",
+   "name": "Kenya",
+   "subtitle": "Savanna & Swahili Coast",
+   "levelFile": "levels/kenya.json",
+   "theme": {"sky": "#F2B66D", "ground": "#B9783F", "accent": "#2F8F83", "ink": "#3A2418"},
+   "chapterFact": "Swahili and English are Kenya's official languages, and the word 'safari' comes from the Swahili for 'journey'.",
+   "phrase": {"text": "KARIBU SANA", "meaning": "Swahili for 'you are very welcome'.", "levels": [2, 4, 6, 8, 10]}
+  },
+  {
+   "id": "petra",
+   "name": "Petra",
+   "subtitle": "The Rose-Red City, Jordan",
+   "levelFile": "levels/petra.json",
+   "theme": {"sky": "#F4D8B8", "ground": "#C9705A", "accent": "#2F8F83", "ink": "#4A2219"},
+   "chapterFact": "The Nabataeans built dams, cisterns and channels to capture scarce rainfall, which allowed a city to flourish in the desert.",
+   "phrase": {"text": "ROSE RED CITY", "meaning": "Petra's famous nickname, from an 1845 poem by John William Burgon.", "levels": [2, 4, 6, 8, 10]}
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto",
+   "subtitle": "Temples & Gardens, Japan",
+   "levelFile": "levels/kyoto.json",
+   "theme": {"sky": "#F6E3E1", "ground": "#B8443A", "accent": "#2F8F83", "ink": "#2B2340"},
+   "chapterFact": "Gion is Kyoto's best-known geisha district, where geiko and maiko still train in traditional music and dance.",
+   "phrase": {"text": "THOUSAND GATES", "meaning": "The tunnels of torii gates winding up Mount Inari.", "levels": [2, 4, 6, 8, 10]}
+  },
+  {
+   "id": "cappadocia",
+   "name": "Cappadocia",
+   "subtitle": "Valleys of Stone, Turkiye",
+   "levelFile": "levels/cappadocia.json",
+   "theme": {"sky": "#FBE3C4", "ground": "#D9A066", "accent": "#2F8F83", "ink": "#4B2E1E"},
+   "chapterFact": "People have carved homes, churches and storerooms into Cappadocia's soft rock for many centuries, and some cave dwellings are still lived in today.",
+   "phrase": {"text": "FAIRY CHIMNEYS", "meaning": "The local name for the region's tall, capped rock spires.", "levels": [2, 4, 6, 8, 10]}
+  },
+  {
+   "id": "andes",
+   "name": "The Andes",
+   "subtitle": "Spine of a Continent",
+   "levelFile": "levels/andes.json",
+   "theme": {"sky": "#CFE3EE", "ground": "#6F7D5C", "accent": "#2F8F83", "ink": "#1F2A3A"},
+   "chapterFact": "The Andes run through seven countries: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina.",
+   "phrase": {"text": "ABOVE THE CLOUDS", "meaning": "How it feels to walk the high Andean trails.", "levels": [2, 4, 6, 8, 10]}
+  },
+  {
+   "id": "reef",
+   "name": "Great Barrier Reef",
+   "subtitle": "Coral Sea, Australia",
+   "levelFile": "levels/reef.json",
+   "theme": {"sky": "#BFE6EA", "ground": "#1E7F93", "accent": "#F08A6C", "ink": "#123446"},
+   "chapterFact": "The Great Barrier Reef is the world's largest coral reef system.",
+   "phrase": {"text": "CORAL KINGDOM", "meaning": "A nickname for the reef's vast underwater world.", "levels": [2, 4, 6, 8, 10]}
+  }
+ ]
+}

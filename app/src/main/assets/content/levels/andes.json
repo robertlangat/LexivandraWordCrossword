@@ -1,0 +1,739 @@
+{
+ "destination": "andes",
+ "levels": [
+  {
+   "id": "andes-01",
+   "number": 41,
+   "letters": "GLACIER",
+   "rows": 9,
+   "cols": 9,
+   "reward": 36,
+   "words": [
+    {
+     "word": "CIGAR",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "CAGE",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "GRACE",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "GARLIC",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "RICE",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "GLACIER",
+     "row": 2,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CLEAR",
+     "row": 3,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LARGE",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "GLARE",
+     "row": 4,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "RAIL",
+     "row": 6,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "REGAL",
+     "row": 8,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "note": "Cusco, 3,400 metres up. Coca tea, slow steps, short breaths."
+  },
+  {
+   "id": "andes-02",
+   "number": 42,
+   "letters": "CONDORS",
+   "rows": 10,
+   "cols": 9,
+   "reward": 38,
+   "words": [
+    {
+     "word": "CROONS",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "DOORS",
+     "row": 0,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CORN",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "SOON",
+     "row": 1,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "CORDON",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SCORN",
+     "row": 3,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "CONDORS",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CONDOR",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "DONOR",
+     "row": 6,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "DONORS",
+     "row": 8,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "The Andes are the longest continental mountain range on Earth, running about 7,000 kilometres along South America."
+  },
+  {
+   "id": "andes-03",
+   "number": 43,
+   "letters": "CLIMBER",
+   "rows": 9,
+   "cols": 9,
+   "reward": 38,
+   "words": [
+    {
+     "word": "LIMB",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "BRIM",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "LIME",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "CLIMBER",
+     "row": 3,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "LIMBER",
+     "row": 3,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "RELIC",
+     "row": 3,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "CLIMB",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CRIB",
+     "row": 5,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "MICE",
+     "row": 5,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CRIME",
+     "row": 8,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "note": "The trail switchbacks forever. A farmer passes us carrying twice our load."
+  },
+  {
+   "id": "andes-04",
+   "number": 44,
+   "letters": "TERRACE",
+   "rows": 10,
+   "cols": 9,
+   "reward": 38,
+   "words": [
+    {
+     "word": "ERECT",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "EATER",
+     "row": 0,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "TREE",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CRATER",
+     "row": 2,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CREATE",
+     "row": 3,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "RETRACE",
+     "row": 3,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "REACT",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TERRACE",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "CAREER",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "TRACE",
+     "row": 8,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CARE",
+     "row": 9,
+     "col": 5,
+     "dir": "across"
+    }
+   ],
+   "fact": "Aconcagua in Argentina, close to 7,000 metres high, is the tallest mountain outside Asia."
+  },
+  {
+   "id": "andes-05",
+   "number": 45,
+   "letters": "POTATOES",
+   "rows": 10,
+   "cols": 9,
+   "reward": 40,
+   "words": [
+    {
+     "word": "POTATO",
+     "row": 0,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "TEAPOTS",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "STOOP",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "TEAPOT",
+     "row": 1,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "PASTE",
+     "row": 1,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "ATOP",
+     "row": 3,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "POTATOES",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "POST",
+     "row": 5,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "TOAST",
+     "row": 5,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "STATE",
+     "row": 5,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "SOAP",
+     "row": 8,
+     "col": 2,
+     "dir": "across"
+    }
+   ],
+   "fact": "Potatoes were first domesticated in the Andes, around southern Peru and northwestern Bolivia, thousands of years ago."
+  },
+  {
+   "id": "andes-06",
+   "number": 46,
+   "letters": "WEAVING",
+   "rows": 9,
+   "cols": 8,
+   "reward": 40,
+   "words": [
+    {
+     "word": "GAVE",
+     "row": 0,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "VEGAN",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "WINE",
+     "row": 1,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "VIEW",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "WAVING",
+     "row": 2,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "WEAVING",
+     "row": 4,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "WAIVE",
+     "row": 4,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "GIVEN",
+     "row": 4,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "NAIVE",
+     "row": 6,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "WING",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "note": "In the market, a weaver shows us how colours come from plants and insects."
+  },
+  {
+   "id": "andes-07",
+   "number": 47,
+   "letters": "PLATEAU",
+   "rows": 9,
+   "cols": 7,
+   "reward": 40,
+   "words": [
+    {
+     "word": "PALATE",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "PEAT",
+     "row": 0,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "PLATEAU",
+     "row": 1,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PALE",
+     "row": 1,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "LEAPT",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "PLATE",
+     "row": 4,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "PETAL",
+     "row": 5,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "TALE",
+     "row": 5,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "TAPE",
+     "row": 8,
+     "col": 0,
+     "dir": "across"
+    }
+   ],
+   "fact": "Machu Picchu, built by the Inca in the 15th century, sits about 2,430 metres above sea level."
+  },
+  {
+   "id": "andes-08",
+   "number": 48,
+   "letters": "ALPACAS",
+   "rows": 8,
+   "cols": 8,
+   "reward": 42,
+   "words": [
+    {
+     "word": "CLASP",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "CLAP",
+     "row": 0,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ALPACA",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "SCALP",
+     "row": 0,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "SPA",
+     "row": 0,
+     "col": 5,
+     "dir": "across"
+    },
+    {
+     "word": "ALPACAS",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "CLAPS",
+     "row": 4,
+     "col": 2,
+     "dir": "across"
+    },
+    {
+     "word": "ALAS",
+     "row": 4,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "SLAP",
+     "row": 4,
+     "col": 6,
+     "dir": "down"
+    },
+    {
+     "word": "CAPS",
+     "row": 7,
+     "col": 1,
+     "dir": "across"
+    }
+   ],
+   "note": "An alpaca inspects my notebook and decides it is not food. Mostly."
+  },
+  {
+   "id": "andes-09",
+   "number": 49,
+   "letters": "HIGHLAND",
+   "rows": 9,
+   "cols": 8,
+   "reward": 42,
+   "words": [
+    {
+     "word": "HIGH",
+     "row": 0,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "HANG",
+     "row": 0,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "NAIL",
+     "row": 0,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "LAND",
+     "row": 0,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "GLAND",
+     "row": 2,
+     "col": 4,
+     "dir": "down"
+    },
+    {
+     "word": "HIGHLAND",
+     "row": 3,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "ALIGN",
+     "row": 5,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "LAID",
+     "row": 5,
+     "col": 1,
+     "dir": "down"
+    },
+    {
+     "word": "GLAD",
+     "row": 5,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "DIAL",
+     "row": 6,
+     "col": 4,
+     "dir": "across"
+    },
+    {
+     "word": "HAND",
+     "row": 8,
+     "col": 4,
+     "dir": "across"
+    }
+   ],
+   "fact": "Lake Titicaca, on the border of Peru and Bolivia, is often called the highest navigable lake in the world."
+  },
+  {
+   "id": "andes-10",
+   "number": 50,
+   "letters": "MOUNTAIN",
+   "rows": 9,
+   "cols": 9,
+   "reward": 42,
+   "words": [
+    {
+     "word": "UNION",
+     "row": 0,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "IOTA",
+     "row": 0,
+     "col": 3,
+     "dir": "down"
+    },
+    {
+     "word": "UNIT",
+     "row": 0,
+     "col": 8,
+     "dir": "down"
+    },
+    {
+     "word": "MOAT",
+     "row": 2,
+     "col": 0,
+     "dir": "across"
+    },
+    {
+     "word": "MAIN",
+     "row": 2,
+     "col": 0,
+     "dir": "down"
+    },
+    {
+     "word": "MOUNT",
+     "row": 2,
+     "col": 5,
+     "dir": "down"
+    },
+    {
+     "word": "AMOUNT",
+     "row": 3,
+     "col": 3,
+     "dir": "across"
+    },
+    {
+     "word": "NATION",
+     "row": 3,
+     "col": 7,
+     "dir": "down"
+    },
+    {
+     "word": "ATOM",
+     "row": 4,
+     "col": 2,
+     "dir": "down"
+    },
+    {
+     "word": "MOUNTAIN",
+     "row": 6,
+     "col": 1,
+     "dir": "across"
+    },
+    {
+     "word": "ANOINT",
+     "row": 8,
+     "col": 3,
+     "dir": "across"
+    }
+   ],
+   "fact": "The Andean condor has one of the largest wingspans of any land bird, reaching about 3 metres."
+  }
+ ]
+}
