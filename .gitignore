@@ -1,0 +1,22 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+local.properties
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Release signing (never commit keys or passwords)
+keystore.properties
+*.jks
+*.keystore
+release-keys/
