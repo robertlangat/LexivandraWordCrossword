@@ -44,7 +44,10 @@ jobs:
         run: ./gradlew --no-daemon :core:test bundleRelease
 
       - name: Verify signature
-        run: jarsigner -verify app/build/outputs/bundle/release/app-release.aab | tail -1
+        run: |
+          AAB=app/build/outputs/bundle/release/app-release.aab
+          jarsigner -verify -strict "$AAB" | grep -q "jar verified" || { echo "::error::Bundle is not signed"; exit 1; }
+          keytool -printcert -jarfile "$AAB" | grep -E "Owner:|SHA256:"
 
       - name: Read version
         id: version
