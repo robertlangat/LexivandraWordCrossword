@@ -6,8 +6,8 @@ Kyoto, Cappadocia, the Andes and the Great Barrier Reef, collecting short facts
 and a hidden phrase in each destination.
 
 * Kotlin · Jetpack Compose · Material 3 · Gradle (Kotlin DSL)
-* Application ID: `com.mobitech.lexivandrawordcrossword` · minSdk 26 · targetSdk 35
-* Fully offline. No accounts, ads, analytics or in-app purchases.
+* Application ID: `com.mobitech.lexivandrawordcrossword` · minSdk 26 · targetSdk 36
+* Puzzles work fully offline. Free with Google AdMob ads; no accounts or in-app purchases.
 
 ## Features
 
@@ -38,6 +38,25 @@ and a hidden phrase in each destination.
   closed or the phone restarts.
 * **Settings** – sound, haptics, hint confirmation, reduce motion.
 * Original launcher icon, code-drawn destination artwork and synthesised sounds.
+
+## Ads (Google AdMob)
+
+* **Consent first:** Google's User Messaging Platform asks for consent where
+  the law requires it. Ads start only once `canRequestAds()` allows it, and
+  Settings shows **Ad privacy choices** where required.
+* **Banner:** an anchored adaptive banner sits at the bottom of the Home,
+  Journey, Completion, Journal, Settings and About screens. It is deliberately
+  left off the puzzle screen, where it would sit next to the letter wheel and
+  invite accidental taps.
+* **Interstitial:** shown only when leaving a completion page. Never during the
+  first 3 (tutorial) puzzles, at most once every 3 completed puzzles, and at
+  least 2 minutes apart. Change these limits in `ads/AdsManager.kt`.
+* **Test vs live IDs:** debug builds use Google's public test IDs; release
+  builds use the live Lexivandra IDs (set in `app/build.gradle.kts`). Never tap
+  live ads on your own phone; add it as a test device in AdMob if you test a
+  release build.
+* **Privacy policy:** [PRIVACY_POLICY.md](PRIVACY_POLICY.md). Use its GitHub
+  URL as the privacy policy link in Play Console.
 
 ## Project layout
 
@@ -117,7 +136,9 @@ See [docs/ADDING_CONTENT.md](docs/ADDING_CONTENT.md).
 
 See [docs/RELEASE.md](docs/RELEASE.md) for creating an upload key, providing it
 through a git-ignored `keystore.properties` or environment variables, and
-building a signed `app-release.aab` with `./gradlew bundleRelease`.
+building a signed `app-release.aab` with `./gradlew bundleRelease`, or with
+the **Release bundle** GitHub Actions workflow once the upload-key secrets are
+set.
 
 ## Licences
 

@@ -48,7 +48,13 @@ fun AboutScreen(vm: GameViewModel) {
                 "Destination scenes are drawn in code from simple shapes; the chimes are synthesised on the device. " +
                     "No third-party images or audio files are bundled.",
             )
-            Section("Privacy", "No accounts, ads, analytics or in-app purchases. Your progress stays on your device.")
+            Section(
+                "Privacy & ads",
+                "Lexivandra is free and supported by ads from Google AdMob. Ads may use your device's advertising ID; " +
+                    "where required by law you are asked for consent first, and you can change your choice in Settings. " +
+                    "There are no accounts or in-app purchases, and your game progress stays on your device. " +
+                    "Privacy policy: github.com/robertlangat/LexivandraWordCrossword/blob/main/PRIVACY_POLICY.md",
+            )
         }
     }
 }

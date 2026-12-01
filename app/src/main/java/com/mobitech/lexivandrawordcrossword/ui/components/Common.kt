@@ -1,5 +1,8 @@
 package com.mobitech.lexivandrawordcrossword.ui.components
 
+import android.app.Activity
+import android.content.Context
+import android.content.ContextWrapper
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -80,4 +83,14 @@ fun ScreenHeader(
         trailing()
         Spacer(Modifier.width(8.dp))
     }
+}
+
+/** Walks the context chain to the hosting activity (needed to show full-screen ads and forms). */
+fun Context.findActivity(): Activity? {
+    var c: Context? = this
+    while (c is ContextWrapper) {
+        if (c is Activity) return c
+        c = c.baseContext
+    }
+    return null
 }

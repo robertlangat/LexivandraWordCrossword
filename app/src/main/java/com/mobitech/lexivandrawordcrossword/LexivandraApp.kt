@@ -1,6 +1,7 @@
 package com.mobitech.lexivandrawordcrossword
 
 import android.app.Application
+import com.mobitech.lexivandrawordcrossword.ads.AdsManager
 import com.mobitech.lexivandrawordcrossword.core.AtomicFileStore
 import com.mobitech.lexivandrawordcrossword.core.ContentLoader
 import com.mobitech.lexivandrawordcrossword.core.GameContent
@@ -27,6 +28,8 @@ class AppContainer(private val app: Application) {
     val dictionary: WordDictionary by lazy {
         WordDictionary(app.assets.open("words/words.txt").bufferedReader().useLines { it.toList() })
     }
+
+    val ads: AdsManager by lazy { AdsManager(app) }
 
     val repository: GameRepository by lazy {
         GameRepository(AtomicFileStore(File(File(app.filesDir, "save"), "progress.json")))

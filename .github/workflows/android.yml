@@ -21,8 +21,8 @@ jobs:
       - name: Unit tests and puzzle validator
         run: ./gradlew --no-daemon :core:test
 
-      - name: Build debug APK
-        run: ./gradlew --no-daemon assembleDebug
+      - name: Build debug APK and release variant
+        run: ./gradlew --no-daemon assembleDebug assembleRelease
 
       - name: Upload debug APK
         uses: actions/upload-artifact@v4
@@ -30,6 +30,16 @@ jobs:
           name: lexivandra-debug-apk
           path: app/build/outputs/apk/debug/app-debug.apk
           if-no-files-found: error
+
+      # The release variant is R8-minified with the live ad IDs. CI signs it with a
+      # throwaway key only so the emulator can install it and catch shrinker crashes.
+      - name: Upload unsigned release APK for smoke test
+        uses: actions/upload-artifact@v4
+        with:
+          name: release-unsigned-apk
+          path: app/build/outputs/apk/release/app-release-unsigned.apk
+          if-no-files-found: error
+          retention-days: 3
 
   emulator-smoke-test:
     needs: build
@@ -41,6 +51,19 @@ jobs:
         with:
           name: lexivandra-debug-apk
           path: apk
+
+      - uses: actions/download-artifact@v4
+        with:
+          name: release-unsigned-apk
+          path: apk
+
+      - name: Sign release APK with a throwaway CI key
+        run: |
+          keytool -genkeypair -keystore ci.jks -storepass cipass1 -keypass cipass1 -alias ci \
+            -keyalg RSA -keysize 2048 -validity 1 -dname "CN=CI smoke test"
+          BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
+          "$BT/zipalign" -f 4 apk/app-release-unsigned.apk apk/aligned.apk
+          "$BT/apksigner" sign --ks ci.jks --ks-pass pass:cipass1 --out apk/app-release-ci.apk apk/aligned.apk
 
       - name: Enable KVM
         run: |
@@ -56,7 +79,10 @@ jobs:
           arch: x86_64
           disable-animations: true
           emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
-          script: python3 ci/smoke_test.py apk/app-debug.apk
+          script: |
+            python3 ci/smoke_test.py apk/app-debug.apk
+            adb uninstall com.mobitech.lexivandrawordcrossword
+            python3 ci/smoke_test.py apk/app-release-ci.apk
 
       - name: Upload smoke-test screenshots
         if: always()

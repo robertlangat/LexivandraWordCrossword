@@ -22,6 +22,7 @@ import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
+import com.mobitech.lexivandrawordcrossword.ads.BannerAd
 import com.mobitech.lexivandrawordcrossword.ui.screens.AboutScreen
 import com.mobitech.lexivandrawordcrossword.ui.screens.CompletionScreen
 import com.mobitech.lexivandrawordcrossword.ui.screens.HomeScreen
@@ -59,7 +60,13 @@ fun LexivandraRoot(vm: GameViewModel = viewModel()) {
                 CircularProgressIndicator(color = Palette.Teal)
             }
         } else {
-            ScreenContent(vm, l, stack.last())
+            val screen = stack.last()
+            Column(Modifier.fillMaxSize()) {
+                Box(Modifier.weight(1f)) { ScreenContent(vm, l, screen) }
+                // No banner on the puzzle screen: it sits right next to the letter wheel,
+                // where accidental taps would be likely (and against AdMob policy).
+                if (screen !is Screen.Puzzle) BannerAd(vm.ads)
+            }
         }
     }
 }

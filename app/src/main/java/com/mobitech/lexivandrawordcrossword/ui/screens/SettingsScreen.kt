@@ -21,12 +21,14 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import com.mobitech.lexivandrawordcrossword.ui.GameViewModel
 import com.mobitech.lexivandrawordcrossword.ui.Screen
 import com.mobitech.lexivandrawordcrossword.ui.components.ScreenHeader
+import com.mobitech.lexivandrawordcrossword.ui.components.findActivity
 import com.mobitech.lexivandrawordcrossword.ui.theme.Palette
 
 @Composable
@@ -56,11 +58,19 @@ fun SettingsScreen(vm: GameViewModel) {
             }
             Spacer(Modifier.width(1.dp))
             Text(
-                "Progress is saved on this device automatically. Lexivandra works fully offline, with no accounts, ads or purchases.",
+                "Progress is saved on this device automatically. Puzzles work fully offline; ads appear only when you are online. No accounts or purchases.",
                 style = MaterialTheme.typography.bodyMedium,
                 color = Palette.InkSoft,
                 modifier = Modifier.padding(vertical = 12.dp),
             )
+            val privacyRequired by vm.ads.privacyOptionsRequired.collectAsStateWithLifecycle()
+            val activity = LocalContext.current.findActivity()
+            if (privacyRequired && activity != null) {
+                OutlinedButton(
+                    onClick = { vm.ads.showPrivacyOptions(activity) },
+                    modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp),
+                ) { Text("Ad privacy choices") }
+            }
             OutlinedButton(onClick = { vm.navigate(Screen.About) }, modifier = Modifier.fillMaxWidth().heightIn(min = 52.dp)) {
                 Text("About & credits")
             }

@@ -22,6 +22,7 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -30,6 +31,7 @@ import com.mobitech.lexivandrawordcrossword.core.Level
 import com.mobitech.lexivandrawordcrossword.ui.GameViewModel
 import com.mobitech.lexivandrawordcrossword.ui.Loaded
 import com.mobitech.lexivandrawordcrossword.ui.components.CoinChip
+import com.mobitech.lexivandrawordcrossword.ui.components.findActivity
 import com.mobitech.lexivandrawordcrossword.ui.components.DestinationArt
 import com.mobitech.lexivandrawordcrossword.ui.theme.Palette
 
@@ -42,6 +44,9 @@ fun CompletionScreen(vm: GameViewModel, l: Loaded, level: Level, coinsAwarded: I
     val isPhraseLevel = level.indexInDestination in destination.phrase.levelIndexes
     val phrase = GameRules.phraseProgress(state, destination)
     val phraseComplete = phrase.none { it == null }
+    val activity = LocalContext.current.findActivity()
+    // Interstitials only appear here, as the player leaves the completion page.
+    fun leave(action: () -> Unit) = vm.ads.showInterstitialIfDue(activity, action)
 
     Column(
         Modifier
@@ -118,19 +123,19 @@ fun CompletionScreen(vm: GameViewModel, l: Loaded, level: Level, coinsAwarded: I
         Spacer(Modifier.height(20.dp))
         if (next != null) {
             Button(
-                onClick = { vm.openLevel(next, replaceCurrent = true) },
+                onClick = { leave { vm.openLevel(next, replaceCurrent = true) } },
                 modifier = Modifier.fillMaxWidth().heightIn(min = 56.dp),
                 colors = ButtonDefaults.buttonColors(containerColor = Palette.Indigo),
                 shape = RoundedCornerShape(18.dp),
             ) { Text("Next puzzle", style = MaterialTheme.typography.titleMedium) }
         }
         OutlinedButton(
-            onClick = { vm.openLevel(level, replaceCurrent = true) },
+            onClick = { leave { vm.openLevel(level, replaceCurrent = true) } },
             modifier = Modifier.fillMaxWidth().padding(top = 8.dp).heightIn(min = 52.dp),
             shape = RoundedCornerShape(18.dp),
         ) { Text("Replay this puzzle") }
         OutlinedButton(
-            onClick = { vm.showJourney() },
+            onClick = { leave { vm.showJourney() } },
             modifier = Modifier.fillMaxWidth().padding(top = 8.dp).heightIn(min = 52.dp),
             shape = RoundedCornerShape(18.dp),
         ) { Text("Journey map") }

@@ -49,6 +49,8 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
     private val container = (app as LexivandraApp).container
 
     /** All saves happen on one background thread, in order. */
+    val ads = container.ads
+
     private val saveThread = Executors.newSingleThreadExecutor().asCoroutineDispatcher()
     private val sounds = SoundPlayer()
     private val haptics = Haptics(app)
@@ -237,6 +239,7 @@ class GameViewModel(app: Application) : AndroidViewModel(app) {
         play(_state.value.settings, Sound.Complete)
         delay(if (_state.value.settings.reduceMotion) 300 else 1100)
         withContext(Dispatchers.Main) {
+            ads.onLevelCompleted(level.number)
             val top = _backStack.value.lastOrNull()
             if (top is Screen.Puzzle && top.levelId == level.id) {
                 replaceTop(Screen.Complete(level.id, completion.coinsAwarded, completion.firstTime))

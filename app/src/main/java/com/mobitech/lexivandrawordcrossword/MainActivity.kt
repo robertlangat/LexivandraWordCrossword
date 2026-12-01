@@ -11,6 +11,7 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
+        (application as LexivandraApp).container.ads.gatherConsent(this)
         setContent {
             LexivandraTheme {
                 LexivandraRoot()
