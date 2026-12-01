@@ -30,6 +30,9 @@ android {
         // Google's public AdMob test IDs: debug builds never request live ads,
         // so testing cannot generate invalid traffic on the AdMob account.
         manifestPlaceholders["admobAppId"] = "ca-app-pub-3940256099942544~3347511713"
+        // -Plexivandra.disableAds=true builds an ad-free copy (used to record store videos).
+        val adsEnabled = project.findProperty("lexivandra.disableAds")?.toString() != "true"
+        buildConfigField("boolean", "ADS_ENABLED", adsEnabled.toString())
         buildConfigField("String", "BANNER_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/9214589741\"")
         buildConfigField("String", "INTERSTITIAL_AD_UNIT_ID", "\"ca-app-pub-3940256099942544/1033173712\"")
     }

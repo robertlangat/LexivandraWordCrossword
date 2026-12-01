@@ -45,6 +45,7 @@ class AdsManager(context: Context) {
 
     /** Call from the activity on launch: updates consent, shows the form if required, then starts ads. */
     fun gatherConsent(activity: Activity) {
+        if (!BuildConfig.ADS_ENABLED) return
         val params = ConsentRequestParameters.Builder().build()
         consent.requestConsentInfoUpdate(
             activity,
